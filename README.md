@@ -2,7 +2,9 @@
 
 106篇课程的单文件阅读页，提供目录、全文搜索、阅读进度和显示设置。课程文字及精选留言归原作者和各留言者所有。
 
-网站地址：https://warrenchang.github.io/
+网站地址：https://warrenchang.github.io/emotional_awareness/
+
+根地址自动转到课程阅读页，并保留课文或搜索书签。
 
 GitHub Pages 从 `main` 分支的根目录发布。无需依赖或构建步骤。原始 PDF 保留在本地资料中，未包含在此仓库中。
 
